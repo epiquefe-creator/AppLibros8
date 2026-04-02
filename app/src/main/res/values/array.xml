@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="estado_libro">
+        <item>Selecciona estado</item>
+        <item>bueno</item>
+        <item>usado</item>
+        <item>muy usado</item>
+    </string-array>
+    <string-array name="genero_libro">
+        <item>Selecciona género</item>
+        <item>Novela histórica</item>
+        <item>Novela policíaca</item>
+        <item>Fantasía</item>
+        <item>Infantil</item>
+        <item>Juvenil</item>
+        <item>Misterio</item>
+        <item>Terror</item>
+        <item>Ciencia Ficción</item>
+        <item>Economía</item>
+        <item>Música</item>
+        <item>Informática</item>
+        <item>Ciencias Naturales</item>
+        <item>Geografía</item>
+        <item>Viajes</item>
+        <item>Aventuras</item>
+        <item>Historia</item>
+        <item>Religión</item>
+        <item>Consulta</item>
+        <item>Hogar</item>
+        <item>Clásico</item>
+        <item>Poesia</item>
+        <item>Teatro</item>
+        <item>Novela</item>
+        <item>Ensayo</item>
+    </string-array>
+
+</resources>
